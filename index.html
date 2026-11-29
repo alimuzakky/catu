@@ -8,8 +8,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Catu">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png?v=6">
-<link rel="apple-touch-icon" href="icons/icon-180.png?v=6">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png?v=8">
+<link rel="apple-touch-icon" href="icons/icon-180.png?v=8">
 <script src="config.js"></script>
 <title>Catu – Keuangan Keluarga Zakky</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,7 +56,7 @@ button,input,select{font:inherit;color:inherit}
 .app{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}
 .side{background:var(--surface);border-right:1px solid var(--line);position:sticky;top:0;height:100vh;padding:18px 12px;display:flex;flex-direction:column;gap:10px;z-index:40;overflow-y:auto}
 .brand{display:flex;align-items:center;gap:10px;padding:2px 8px 12px;font-family:var(--f-display);font-weight:700;font-size:19px;letter-spacing:-.01em;border-bottom:1px solid var(--line)}
-.mark{width:34px;height:34px;border-radius:11px;background:var(--btn);color:#fff;display:grid;place-items:center;flex:none}
+.mark{width:38px;height:38px;border-radius:0;background:none;display:block;flex:none}
 .nav{display:flex;flex-direction:column;gap:2px;padding-top:6px}
 .nav button{display:flex;align-items:center;gap:12px;border:0;background:transparent;border-radius:10px;padding:10px 12px;cursor:pointer;color:var(--ink-2);text-align:left;width:100%}
 .nav button:hover{background:var(--surface-2)}
@@ -484,7 +484,7 @@ tr.sel td{background:var(--band)}
 <div class="app">
   <aside class="side" id="side" aria-label="Menu utama">
     <div class="brand">
-      <span class="mark" aria-hidden="true"><img src="icons/mark.png?v=6" width="22" height="22" alt="" style="display:block;object-fit:contain"></span>
+      <span class="mark" aria-hidden="true"><img src="icons/mark.png?v=8" width="38" height="38" alt="" style="display:block;object-fit:contain"></span>
       <span>Catu</span>
     </div>
     <nav class="nav" id="nav" aria-label="Halaman"></nav>
@@ -511,7 +511,7 @@ tr.sel td{background:var(--band)}
         <div class="mbwrap">
         <div class="mb">
           <div class="mb-head">
-            <div class="mb-top"><span class="mb-brand"><img src="icons/mark.png?v=6" width="26" height="26" alt="" style="display:block;object-fit:contain">Catu</span><span class="mb-acts"><button type="button" class="mb-ib" id="mb-reload" aria-label="Muat ulang data"></button><button type="button" class="mb-ib" data-go="set" id="mb-gear" aria-label="Pengaturan dan profil"></button></span></div>
+            <div class="mb-top"><span class="mb-brand"><img src="icons/mark.png?v=8" width="30" height="30" alt="" style="display:block;object-fit:contain">Catu</span><span class="mb-acts"><button type="button" class="mb-ib" id="mb-reload" aria-label="Muat ulang data"></button><button type="button" class="mb-ib" data-go="set" id="mb-gear" aria-label="Pengaturan dan profil"></button></span></div>
             <p class="mb-hello" id="greet"></p><p class="mb-date" id="today"></p>
           </div>
           <div class="bal" id="hero"></div>
@@ -770,7 +770,7 @@ tr.sel td{background:var(--band)}
 </div>
 <div class="auth" id="auth" hidden role="dialog" aria-modal="true" aria-labelledby="au-title">
   <div class="au-box">
-    <img src="icons/mark.png?v=6" width="64" height="64" alt="" style="display:block;object-fit:contain">
+    <img src="icons/mark.png?v=8" width="64" height="64" alt="" style="display:block;object-fit:contain">
     <h1 class="au-title" id="au-title">Catu</h1>
     <p class="au-sub" id="au-sub"></p>
     <div class="au-field" id="au-server" hidden>
